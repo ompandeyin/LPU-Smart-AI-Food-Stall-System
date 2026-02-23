@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row justify-content-center">
+  <div class="col-md-5">
+    <div class="p-4 card-soft">
+      <h4 class="mb-3">LPU Student Login Portal</h4>
+
+      <form method="post">
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input class="form-control" type="email" name="email" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input class="form-control" type="password" name="password" required>
+        </div>
+
+        <button class="btn btn-primary w-100">Login</button>
+      </form>
+
+      <p class="small-muted mt-3 mb-0">
+        Admin: admin@campus.com / admin123
+      </p>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
